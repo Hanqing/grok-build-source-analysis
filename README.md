@@ -16,10 +16,15 @@
 ## 本地预览
 
 ~~~sh
-python3 -m venv .venv
-. .venv/bin/activate
-pip install -r requirements.txt
-mkdocs serve
+npm install
+npm run docs:dev
 ~~~
 
-站点由 MkDocs Material 构建，并通过 GitHub Actions 自动部署到 GitHub Pages。
+生产构建与本地预览：
+
+~~~sh
+npm run docs:build
+npm run docs:preview
+~~~
+
+站点由 VitePress 构建，并通过 GitHub Actions 自动部署到 GitHub Pages。

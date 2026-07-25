@@ -1,0 +1,69 @@
+:root {
+  --vp-c-brand-1: #e8590c;
+  --vp-c-brand-2: #f76707;
+  --vp-c-brand-3: #fd7e14;
+  --vp-c-brand-soft: rgba(232, 89, 12, 0.14);
+  --vp-font-family-base: "Inter", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --vp-font-family-mono: "SFMono-Regular", "Cascadia Code", "JetBrains Mono", monospace;
+  --vp-layout-max-width: 1536px;
+}
+
+.dark {
+  --vp-c-brand-1: #ffa94d;
+  --vp-c-brand-2: #fd7e14;
+  --vp-c-brand-3: #f76707;
+  --vp-c-brand-soft: rgba(255, 169, 77, 0.16);
+}
+
+.VPDoc.has-aside .content-container {
+  max-width: 960px;
+}
+
+.vp-doc {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.vp-doc h1 {
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.vp-doc h2 {
+  border-top: 0;
+  border-bottom: 1px solid var(--vp-c-divider);
+  padding-top: 28px;
+  padding-bottom: 10px;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+}
+
+.vp-doc div[class*='language-'] {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.vp-doc .mermaid {
+  margin: 24px 0;
+  overflow-x: auto;
+  text-align: center;
+}
+
+.vp-doc .mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 767px) {
+  .vp-doc {
+    font-size: 15px;
+  }
+
+  .vp-doc table {
+    display: block;
+    overflow-x: auto;
+  }
+}

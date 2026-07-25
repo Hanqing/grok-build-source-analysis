@@ -1,4 +1,6 @@
 .venv/
 site/
 __pycache__/
-
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
